@@ -26,4 +26,24 @@ entire project.
 
 ### Project Draft - April 7
 
+1. Gather data that will be used in your project if you haven’t already.
+  - see 6,7 above
+2. Design the study (e.g., define cohort, target and features; carefully split data into training, validation to avoid overfitting)
+  - by March 10
+3. Clean and process the data.
+  - by March 15
+4. Develop and implement the modeling pipeline.
+  - by March 20
+5. Evaluate the model candidates on the performance met-
+rics.
+  - by March 20
+6. Interpret the results from your model (e.g., show predic-
+tive features, compare to literature in terms of finding,
+present as cool visualization).
+All the steps in project execution should be done by the
+paper draft due date and iterate at least another time by the final due day. 
+  - by March 31: full draft written
+  - iterate after first full draft until deadline
+
 ### Final Submission - April 25
+

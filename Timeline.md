@@ -13,13 +13,16 @@ time).
 5. Setup the analytic infrastructure for your project (including both hardware and software environment, e.g., AWS or local clusters with Spark, python and all necessary packages).
   - by March 3
 6. Discover the key data that will be used in your project and make sure an efficient path for obtaining the dataset. This is a crucial step and can be quite time-consuming, so do it on the first day and never stops until the project completion.
-  - 
+  - by March 3
+  - Blockers: waiting on approval for the SHHS database
 7. Generate initial statistics over the raw data to make sure the data quality is good enough and the key assumption about the data are met.
+  - by March 3-10?
+  - Blockers: waiting on approval for the SHHS database
 8. Identify the high-level technical approaches for the project (e.g., what algorithms to use or pipelines to use). 
+  - by March 3
 9. Prepare a timeline and milestones of deliverables for the
 entire project.
-10. It’s required to utilize big data tools in your project
-All the above steps in project initiation should be demon- strated in your project. 
+  - by February 25
 
 ### Project Draft - April 7
 

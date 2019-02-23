@@ -1,9 +1,7 @@
 ### Project Initiation
 
 1. Identify and motivate the problems that you want to address in your project.
-
 2. Conduct literature search to understand the state of arts and the gap for solving the problem.
-
 3. Formulate the data science problem in details (e.g., clas- sification vs. predictive modeling vs. clustering problem). 4. Identify clearly the success metric that you would like to use (e.g., AUC, accuracy, recall, speedup in running
 time).
 5. Setup the analytic infrastructure for your project (includ-
@@ -14,4 +12,4 @@ ing both hardware and software environment, e.g., AWS or local clusters with Spa
 9. Prepare a timeline and milestones of deliverables for the
 entire project.
 10. It’s required to utilize big data tools in your project
-All the above steps in project initiation should be demon- strated in your project
+All the above steps in project initiation should be demon- strated in your project. 

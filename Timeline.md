@@ -1,7 +1,9 @@
 ### Project Initiation
 
-Identify and motivate the problems that you want to address in your project.
+1. Identify and motivate the problems that you want to address in your project.
+
 2. Conduct literature search to understand the state of arts and the gap for solving the problem.
+
 3. Formulate the data science problem in details (e.g., clas- sification vs. predictive modeling vs. clustering problem). 4. Identify clearly the success metric that you would like to use (e.g., AUC, accuracy, recall, speedup in running
 time).
 5. Setup the analytic infrastructure for your project (includ-

@@ -11,7 +11,7 @@
 1. Read raw EDF files from SHHS database and convert to MNE EDF objects.
 2. Read annotation XML files from SHHS database and convert to MNE annotation objects.
 3. Mark EDF objects with annotation objects.
-4. Convert raw EDF signals to spectral density representations over 30-second windows.
+4. Convert raw EDF signals to spectral density representations over 30-second windows, using the [multitaper method](https://en.wikipedia.org/wiki/Multitaper).
 
 ### Sleep Stage Annotation Training
 TODO
